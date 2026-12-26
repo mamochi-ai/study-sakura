@@ -5,3 +5,6 @@ public/pdfjs
 
 test-results/
 playwright-report/
+
+# 設計書セットの ZIP（docs/handoff から作る。リポジトリには入れない）
+/handoff/
